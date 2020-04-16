@@ -1,0 +1,7 @@
+What Systems/ patterns are used? I'm using the command pattern for the player's movement and strategy pattern for the player, enemies, and weapons. I began adding observer pattern on the enemies and player but that currently doesn't work.
+
+How is the game structured and why did you structure it like that? The game revoles around a 'world' that contains a 2D array of 'rooms' that each contain a 2D array of 'tiles'. I structured it this way to add the possibility of having multiple rooms in a world and added a bit of logic to potentially have different sized rooms as currently, they're all the same. I also structured it this way for reasons you'll find in limitations below.
+
+What still doesn't work: The player can currently only walk around the world. There is no restriction yet on which tiles they can walk on. Additionally, if the player walks out of bounds of the world, the game crashes due to the player being out of the array. I plan on adding the logic to properly restrict movement and add exception handling for the out-of-bounds movement potential.
+
+Limitations: The console window only allows to write in each line once. As soon as I create a newline, I can't edit the previous line. Due to this, I had to make an algorithm that displays the rooms in a row-by-row basis so that it could be displayed properly.
